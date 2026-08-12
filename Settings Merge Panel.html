@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings Merge Panel</title>
+    <link rel="stylesheet" href="./Styles/styles.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1>Akash  Merge Panel</h1>
+            <p>Learn how to merge default settings with user overrides using the Spread Operator.</p>
+        </div>
+    </header>
+
+    <section class="container merge-section">
+        <div class="grid-layout-3">
+            <div class="panel">
+                <div class="panel-header">
+                    <h3>Default Settings</h3>
+                </div>
+                <textarea id="default-settings" class="code-block" spellcheck="false"></textarea>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h3>User Overrides</h3>
+                </div>
+                <textarea id="user-settings" class="code-block" spellcheck="false"></textarea>
+            </div>
+
+            <div class="panel result-panel">
+                <div class="panel-header">
+                    <h3>Merged Result</h3>
+                </div>
+                <div id="merged-output" class="code-block output-block"></div>
+            </div>
+        </div>
+        
+        <div class="action-container">
+            <button id="reset-btn" class="action-btn secondary">Reset Data</button>
+            <button id="merge-btn" class="action-btn">Merge Settings</button>
+            <button id="copy-btn" class="action-btn secondary">Copy Result</button>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

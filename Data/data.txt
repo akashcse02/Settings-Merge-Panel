@@ -1,0 +1,74 @@
+=====Default Settings======
+{
+  "theme": "system",
+  "language": "en-US",
+  "timezone": "UTC",
+  "dashboard": {
+    "showMetrics": true,
+    "layout": "compact",
+    "widgets": ["analytics", "tasks", "calendar"]
+  },
+  "security": {
+    "twoFactor": false,
+    "sessionTimeout": 30,
+    "loginAlerts": false
+  },
+  "notifications": {
+    "email": true,
+    "sms": false,
+    "push": true
+  }
+}
+
+
+=================User Overrides===================
+{
+  "theme": "dark",
+  "timezone": "Asia/Dhaka",
+  "dashboard": {
+    "layout": "spacious"
+  },
+  "security": {
+    "twoFactor": true,
+    "loginAlerts": true
+  },
+  "notifications": {
+    "push": false
+  }
+}
+
+
+
+
+------------------------------------------------------------
+
+=====Default Settings======
+JSON
+{
+  "volume": 80,
+  "autoPlay": true,
+  "quality": "1080p",
+  "dashboard": {
+    "subtitles": "off",
+    "playbackSpeed": 1.0
+  },
+  "security": {
+    "parentalControl": false,
+    "pinCode": null
+  }
+}
+
+=================User Overrides=============
+JSON
+{
+  "autoPlay": false,
+  "quality": "4k",
+  "dashboard": {
+    "subtitles": "en",
+    "theme": "cinema"
+  },
+  "security": {
+    "parentalControl": true,
+    "pinCode": 1234
+  }
+}
